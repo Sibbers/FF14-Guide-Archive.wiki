@@ -1,0 +1,3 @@
+Welcome to the Guide Archive!
+
+Please use the sidebar to navigate to the pages/guides you are looking for. The purpose of this wiki is to re-link and provide a central spot for ff14 guides. I didn't produce any on here so please be sure to give the folks that did some love!
