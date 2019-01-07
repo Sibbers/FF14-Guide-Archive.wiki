@@ -11,8 +11,14 @@
 <summary>Crafter Guides</summary>
 </details>
 <details>
+<summary>Trial Guides</summary>
+</details>
+<details>
 <summary>Raid Guides</summary>
 </details>
 <details>
-<summary>Third Party Help Install Guide</summary>
+<summary>Alliance Raid Guides</summary>
+</details>
+<details>
+<summary>Third Party App Install Guide</summary>
 </details>
