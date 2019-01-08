@@ -8,7 +8,6 @@ Hopefully you will find something in here that will teach you how to gitgud!
 <details>
 <summary>Job Guides</summary>
 
-+ [Summoner](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Summoner-Guides)
 
 </details>
 <details>
