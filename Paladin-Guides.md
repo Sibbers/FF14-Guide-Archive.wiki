@@ -1,1 +1,1 @@
--
+* [An In Depth look at Paladin by Emiin Vanih](https://docs.google.com/document/d/1Dsmp2i8Nm5_1oaPvZstFISSA2ThGgu2gZVshNONpE30/edit)
