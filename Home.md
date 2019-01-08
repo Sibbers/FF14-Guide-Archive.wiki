@@ -9,7 +9,7 @@ Hopefully you will find something in here that will teach you how to gitgud!
 <summary>Job Guides</summary>
 
 + [Summoner](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Summoner-Guides)
-+ markdown list 2
+
 </details>
 <details>
 <summary>Gatherer Guides</summary>
@@ -22,6 +22,9 @@ Hopefully you will find something in here that will teach you how to gitgud!
 </details>
 <details>
 <summary>Raid Guides</summary>
+
++ [Sigmascape V1.0 (Savage) Raid Guide (O5S)-Video Guide MTQcapture](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Summoner-Guides)
+
 </details>
 <details>
 <summary>Alliance Raid Guides</summary>
