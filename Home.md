@@ -8,6 +8,20 @@ Hopefully you will find something in here that will teach you how to gitgud!
 <details>
 <summary>Job Guides</summary>
 
++ [Astrologian Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Astrologian-Guides)
++ [Bard Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Bard-Guides)
++ [Black Mage Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Black-Mage-Guides)
++ [Dark Knight Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Dark-Knight-Guide)
++ [Dragoon Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Dragoon-Guide)
++ [Machinist Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Machinist-Guides)
++ [Monk Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Monk-Guides)
++ [Ninja Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Ninja-Guides)
++ [Paladin Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Paladin-Guides)
++ [Red Mage Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Red-Mage-Guides)
++ [Samurai Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Samurai-Guides)
++ [Scholar Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Scholar-Guides)
++ [Summoner Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Summoner-Guides)
++ [Warrior Guides](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Warrior-Guides)
 
 </details>
 <details>
@@ -21,9 +35,6 @@ Hopefully you will find something in here that will teach you how to gitgud!
 </details>
 <details>
 <summary>Raid Guides</summary>
-
-+ [Sigmascape V1.0 (Savage) Raid Guide (O5S)-Video Guide MTQcapture](https://github.com/Sibbers/FF14-Guide-Archive/wiki/Summoner-Guides)
-
 </details>
 <details>
 <summary>Alliance Raid Guides</summary>
