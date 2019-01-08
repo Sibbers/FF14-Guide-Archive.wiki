@@ -1,1 +1,1 @@
--
++ [4.x Black Mage Guide by Laqi Thish](https://docs.google.com/document/d/1jwA4kzXgnHF7gjUxY5E90zOQdyBW1F13MVUTk-aJZY4)
