@@ -1,1 +1,1 @@
--
+* [ The Art of Managing Procs: An Impactful Red Mage Guide](https://www.mooglemedia.com/rdm-guide/)
