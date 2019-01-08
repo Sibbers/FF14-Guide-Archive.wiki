@@ -1,1 +1,1 @@
-+ 
++ [FFXIV Botanist Leveling Guide (70 Stormblood Updated)](https://www.ffxivguild.com/ff14-botany-botanist-leveling-guide-a-realm-reborn/)
