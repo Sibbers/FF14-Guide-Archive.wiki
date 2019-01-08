@@ -1,1 +1,1 @@
--
++ [Bushido: A PvE Samurai Guide by Aureum Sanguinis](https://goo.gl/LFLX7H)
