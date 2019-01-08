@@ -1,1 +1,1 @@
--
+* [Warrior: The Berserkless Berseker by Ny Cro](https://docs.google.com/document/d/11Az3F0wkpgFf6rIxFji_O6JUrutQUu4_XgswVBDOsUI/edit)
