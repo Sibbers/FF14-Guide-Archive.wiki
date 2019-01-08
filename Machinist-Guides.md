@@ -1,1 +1,1 @@
--
++ [4.x Intermediate Machinist Guide by Lynn Nuvestrahl](https://docs.google.com/document/d/1BaJWWkSajcyIMb-d07gtEdtHrmb9cpOXsKyMiEuU6oc/edit)
