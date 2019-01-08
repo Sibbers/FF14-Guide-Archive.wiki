@@ -1,1 +1,1 @@
--
+[The Way of the Scholar by Video Games](https://docs.google.com/document/d/1zjHYwu6WI2d-_z7-GM-UFzgxqrNZlS2qdjVL4f-Yen0/edit?usp=sharing)
