@@ -1,1 +1,1 @@
-* [Tornado Kick is Pretty Good by Tiffany Liz](https://docs.google.com/document/d/10bGbxDogNxijYg_8OIp8XHaPR0tBCjXGhlv-j3dhWMc/edit)
+* [Kyo’s Ninja Guide by Kyorakun Shunsui](https://docs.google.com/document/d/1UfWHBn61fleUEkAwY-6W-OJ__gbsqLreq_fOd05ImcI/edit#)
